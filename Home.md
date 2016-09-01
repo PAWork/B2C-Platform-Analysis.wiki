@@ -1,0 +1,1 @@
+Welcome to the B2C-Platform-Analysis wiki!_
